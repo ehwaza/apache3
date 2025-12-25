@@ -1,0 +1,14 @@
+{
+  "episodes": 1,
+  "generation": 1,
+  "best_sharpe": 0.0,
+  "total_profit": -0.0021318416154998705,
+  "evolutionary_leaps": [
+    {
+      "episode": 0,
+      "fitness": 0.39610055262804966,
+      "improvement": 396.1005526280496
+    }
+  ],
+  "timestamp": "2025-12-25T20:43:50.173702"
+}

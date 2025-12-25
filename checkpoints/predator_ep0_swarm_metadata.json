@@ -1,0 +1,147 @@
+{
+  "generation": 1,
+  "next_agent_id": 27,
+  "best_fitness_history": [
+    0.39610055262804966
+  ],
+  "avg_fitness_history": [
+    0.39610055262804966
+  ],
+  "agents": [
+    {
+      "agent_id": 0,
+      "fitness": 0.39610055262804966,
+      "sharpe": 0.5,
+      "win_rate": 0.0,
+      "specialty": "scalper",
+      "preferred_timeframe": "M5",
+      "risk_tolerance": 0.7318420430247207
+    },
+    {
+      "agent_id": 1,
+      "fitness": 0.39610055262804966,
+      "sharpe": 0.5,
+      "win_rate": 0.0,
+      "specialty": "swing",
+      "preferred_timeframe": "M15",
+      "risk_tolerance": 0.7877190430023493
+    },
+    {
+      "agent_id": 2,
+      "fitness": 0.39610055262804966,
+      "sharpe": 0.5,
+      "win_rate": 0.0,
+      "specialty": "trend_follower",
+      "preferred_timeframe": "H1",
+      "risk_tolerance": 0.3886768001348548
+    },
+    {
+      "agent_id": 15,
+      "fitness": 0.5,
+      "sharpe": 0.0,
+      "win_rate": 0.0,
+      "specialty": "swing",
+      "preferred_timeframe": "M15",
+      "risk_tolerance": 0.5760946224590517
+    },
+    {
+      "agent_id": 16,
+      "fitness": 0.5,
+      "sharpe": 0.0,
+      "win_rate": 0.0,
+      "specialty": "breakout",
+      "preferred_timeframe": "D1",
+      "risk_tolerance": 0.8590423940426924
+    },
+    {
+      "agent_id": 17,
+      "fitness": 0.5,
+      "sharpe": 0.0,
+      "win_rate": 0.0,
+      "specialty": "swing",
+      "preferred_timeframe": "M5",
+      "risk_tolerance": 0.46723304262539567
+    },
+    {
+      "agent_id": 18,
+      "fitness": 0.5,
+      "sharpe": 0.0,
+      "win_rate": 0.0,
+      "specialty": "scalper",
+      "preferred_timeframe": "M5",
+      "risk_tolerance": 0.7184384491816156
+    },
+    {
+      "agent_id": 19,
+      "fitness": 0.5,
+      "sharpe": 0.0,
+      "win_rate": 0.0,
+      "specialty": "mean_reversion",
+      "preferred_timeframe": "H4",
+      "risk_tolerance": 0.4219296051341113
+    },
+    {
+      "agent_id": 20,
+      "fitness": 0.5,
+      "sharpe": 0.0,
+      "win_rate": 0.0,
+      "specialty": "trend_follower",
+      "preferred_timeframe": "H1",
+      "risk_tolerance": 0.38536705223921197
+    },
+    {
+      "agent_id": 21,
+      "fitness": 0.5,
+      "sharpe": 0.0,
+      "win_rate": 0.0,
+      "specialty": "breakout",
+      "preferred_timeframe": "D1",
+      "risk_tolerance": 0.8996119456820673
+    },
+    {
+      "agent_id": 22,
+      "fitness": 0.5,
+      "sharpe": 0.0,
+      "win_rate": 0.0,
+      "specialty": "scalper",
+      "preferred_timeframe": "H4",
+      "risk_tolerance": 0.8490732739681175
+    },
+    {
+      "agent_id": 23,
+      "fitness": 0.5,
+      "sharpe": 0.0,
+      "win_rate": 0.0,
+      "specialty": "swing",
+      "preferred_timeframe": "M15",
+      "risk_tolerance": 0.8398991932270903
+    },
+    {
+      "agent_id": 24,
+      "fitness": 0.5,
+      "sharpe": 0.0,
+      "win_rate": 0.0,
+      "specialty": "swing",
+      "preferred_timeframe": "M15",
+      "risk_tolerance": 0.5682799777270144
+    },
+    {
+      "agent_id": 25,
+      "fitness": 0.5,
+      "sharpe": 0.0,
+      "win_rate": 0.0,
+      "specialty": "trend_follower",
+      "preferred_timeframe": "H1",
+      "risk_tolerance": 0.4135877517023723
+    },
+    {
+      "agent_id": 26,
+      "fitness": 0.5,
+      "sharpe": 0.0,
+      "win_rate": 0.0,
+      "specialty": "scalper",
+      "preferred_timeframe": "M5",
+      "risk_tolerance": 0.4642495790524199
+    }
+  ]
+}
